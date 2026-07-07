@@ -1,0 +1,24 @@
+# Never upload your secret API key
+   .env
+
+   # These are large, auto-generated folders - not source code, don't need to be in Git
+   chroma_db/
+   chroma_db_v2/
+
+   # Python cache files (auto-generated, not needed)
+   __pycache__/
+   *.pyc
+
+   # Never upload your secret API key
+.env
+
+# These are large, auto-generated folders - not source code, don't need to be in Git
+chroma_db/
+chroma_db_v2/
+
+# Not part of this project
+going_crazy/
+
+# Python cache files (auto-generated, not needed)
+__pycache__/
+*.pyc
