@@ -1,4 +1,4 @@
-# RAG Chatbot
+# RAG Chatbot - IPC Legal Assistant
 
 A chatbot that answers questions about a document (currently the Indian Penal Code)
 using RAG (Retrieval-Augmented Generation).
