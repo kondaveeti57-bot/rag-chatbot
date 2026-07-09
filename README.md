@@ -1,4 +1,4 @@
-# RAG Chatbot
+# RAG Chatbot (Indian Penal Code Edition)
 
 A chatbot that answers questions about a document (currently the Indian Penal Code)
 using RAG (Retrieval-Augmented Generation).
