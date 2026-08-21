@@ -1,0 +1,24 @@
+name: Check Python Syntax
+
+# This decides WHEN this automation runs
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest   # GitHub runs this on a temporary Linux computer, free
+
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Check every .py file compiles (catches syntax errors)
+        run: python -m py_compile *.py
